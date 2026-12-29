@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Abas Leves Lab</title>
+<h1>Abas Leves Lab</h1><p></p>
+<script>
+document.querySelector('p').textContent = location.search+' wasDiscarded='+document.wasDiscarded+' '+Date.now();
+for(let i=1;i<=12;i++){
+  const a=document.createElement('a');
+  a.href='?id='+i;
+  a.textContent='Teste '+i;
+  document.body.append(a,document.createElement('br'));
+}
+</script>

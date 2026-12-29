@@ -1,0 +1,32 @@
+{
+  "description": {
+    "message": "Discard tabs in this window and verify the result. Batch mode skips pinned, audible and protected tabs."
+  },
+  "menu": {
+    "message": "Discard this tab"
+  },
+  "outras": {
+    "message": "Discard other eligible tabs"
+  },
+  "atual": {
+    "message": "Discard current tab"
+  },
+  "protecao": {
+    "message": "Batch mode skips pinned, audible, browser-protected and visible split tabs."
+  },
+  "aviso": {
+    "message": "Save edits first. Pages reload when revisited. Individual actions bypass batch protections."
+  },
+  "resultado": {
+    "message": "Last action · Discarded $1 · Failed $2 · Skipped $3 · Pending $4"
+  },
+  "quantidade": {
+    "message": "Now in this window · Eligible $1 · Protected background tabs $2"
+  },
+  "aguarde": {
+    "message": "Checking tabs…"
+  },
+  "erro": {
+    "message": "Could not verify. Reopen the popup."
+  }
+}

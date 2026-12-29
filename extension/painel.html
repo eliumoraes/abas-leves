@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Abas Leves</title>
+<style>
+body{width:304px;margin:18px;font:14px/1.45 system-ui;color:#182b40;background:#f6fafc}
+header{display:flex;gap:10px;align-items:center;font-size:18px;font-weight:700}
+button{width:100%;padding:9px;color:#064d54;background:white;border:1px solid #98c5c3;border-radius:8px;font:600 14px system-ui;margin:3px 0}
+#outras{background:#00645f;color:white}
+button:disabled{opacity:.48}
+button:enabled:hover{cursor:pointer;box-shadow:0 0 0 2px #46b9a8}
+small{display:block;margin:10px 0;color:#435468;font-size:13px}
+#estado:empty{display:none}
+#estado{padding:9px;background:#e1f2ee;border-radius:8px}
+</style>
+<header><img src="icons/32.png" alt="">Abas Leves</header>
+<p id="quantidade"></p>
+<button id="outras" disabled></button>
+<small id="protecao"></small>
+<button id="atual" disabled></button>
+<small id="aviso"></small>
+<p id="estado" role="status"></p>
+<script src="regras.js"></script>
+<script src="painel.js"></script>

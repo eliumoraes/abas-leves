@@ -1,0 +1,32 @@
+{
+  "description": {
+    "message": "Desativa abas nesta janela e confere o resultado. No lote, preserva abas fixadas, com áudio ou protegidas."
+  },
+  "menu": {
+    "message": "Desativar esta aba"
+  },
+  "outras": {
+    "message": "Desativar as outras abas elegíveis"
+  },
+  "atual": {
+    "message": "Desativar a aba atual"
+  },
+  "protecao": {
+    "message": "O lote preserva abas fixadas, com áudio, protegidas pelo navegador ou visíveis em tela dividida."
+  },
+  "aviso": {
+    "message": "Salve suas edições antes. As páginas recarregam ao voltar. A ação individual ignora as proteções do lote."
+  },
+  "resultado": {
+    "message": "Última ação · Desativadas $1 · Falhas $2 · Ignoradas $3 · Pendentes $4"
+  },
+  "quantidade": {
+    "message": "Agora nesta janela · Elegíveis $1 · Protegidas em segundo plano $2"
+  },
+  "aguarde": {
+    "message": "Conferindo o descarte…"
+  },
+  "erro": {
+    "message": "Não foi possível confirmar. Reabra o painel."
+  }
+}
